@@ -2,8 +2,9 @@
 
 ## About this Wiki
 
-This is the Wiki for the `App` in `Flutter`.
-[Visit the App Repo](github.com/starklicht/starklicht-stm32)
+This is the Wiki for the `App` in `Flutter`. With the App, you can control the Starklicht Microcontroller.
+
+[Visit the Microcontroller Repo](github.com/starklicht/starklicht-stm32)
 
 ## About the Project
 
