@@ -25,6 +25,8 @@ Once connected, you will see a confirmation message, and you can start controlli
 
 ### 2.1. Connections
 
+![Connection GIF](media/connection.gif)
+
 The "Connections" tab is where you manage your connected Starklicht lamps.
 
 *   **Device List:** This list shows all the Starklicht lamps that are currently connected to the app.
@@ -38,6 +40,8 @@ The "Connections" tab is where you manage your connected Starklicht lamps.
 
 ### 2.2. Color Picker
 
+![Color Picker GIF](media/color.gif)
+
 The "Color" tab allows you to set the color of your Starklicht lamp instantly.
 
 *   **Color Wheel:** Select a color from the color wheel for precise control.
@@ -47,6 +51,8 @@ The "Color" tab allows you to set the color of your Starklicht lamp instantly.
 *   **Save/Delete Colors:** You can save the currently selected color to your saved colors list, or delete a color from the list.
 
 ### 2.3. Animation Editor
+
+![Animation Editor GIF](media/animation-editor.gif)
 
 The "Animation" tab is where you can create custom color animations.
 
@@ -62,6 +68,8 @@ The "Animation" tab is where you can create custom color animations.
 
 ### 2.4. Animation Library
 
+![Animation Library GIF](media/animations.gif)
+
 The "Animation Library" is where you can find all your saved animations.
 
 *   **Search:** Search for a specific animation by name.
@@ -69,6 +77,8 @@ The "Animation Library" is where you can find all your saved animations.
 *   **Edit Animation:** Long-press on an animation to open the context menu, where you can edit, rename, or delete the animation.
 
 ### 2.5. Timeline Orchestration
+
+❗️ This feature development is in progress!
 
 The "Timeline" tab allows you to sequence complex lighting events.
 
