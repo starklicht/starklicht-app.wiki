@@ -16,53 +16,66 @@ Before you can control your Starklicht lamp, you need to connect it to the app v
 2.  **Enable Bluetooth on your device.**
 3.  **Open the Starklicht Controller app.**
 4.  **Navigate to the "Connections" tab.**
-5.  **The app will automatically scan for nearby Starklicht lamps.**
+5.  **Tap the "+" button to search for nearby Starklicht lamps.**
 6.  **Tap on your lamp from the list to connect.**
 
 Once connected, you will see a confirmation message, and you can start controlling your lamp.
 
 ## 2. App Features
 
-### 2.1. Color Picker
+### 2.1. Connections
+
+The "Connections" tab is where you manage your connected Starklicht lamps.
+
+*   **Device List:** This list shows all the Starklicht lamps that are currently connected to the app.
+*   **Device Options:** For each device, you can configure the following options:
+    *   **Rename:** Give your lamp a custom name for easy identification.
+    *   **Invert Colors:** Invert the colors of the lamp's output.
+    *   **Delay:** Add a delay to the lamp's response time.
+    *   **Activate/Deactivate:** Temporarily disable a lamp without disconnecting it.
+    *   **Lamp Groups:** Assign a lamp to a group to control multiple lamps at once.
+*   **Disconnect:** Disconnect a lamp from the app.
+
+### 2.2. Color Picker
 
 The "Color" tab allows you to set the color of your Starklicht lamp instantly.
 
 *   **Color Wheel:** Select a color from the color wheel for precise control.
-*   **Color Fades:** Create smooth transitions between colors.
-*   **Save Colors:** Save your favorite colors for quick access.
+*   **Saved Colors:** Save your favorite colors for quick access.
+*   **Random Color:** Generate a random color.
+*   **Smooth Transitions:** Create smooth transitions between colors by enabling the "Smooth Transitions" option. You can also set the duration of the transition.
+*   **Save/Delete Colors:** You can save the currently selected color to your saved colors list, or delete a color from the list.
 
-### 2.2. Animation Editor
+### 2.3. Animation Editor
 
 The "Animation" tab is where you can create custom color animations.
 
-*   **Create New Animations:** Design your own animations by adding color keyframes.
-*   **Preview Animations:** See a live preview of your animation on your Starklicht lamp.
-*   **Animation Library:** Save your animations to the library for later use.
+*   **Timeline:** The timeline allows you to add, edit, and arrange color keyframes. You can tap on the timeline to add a new keyframe, and drag the keyframes to change their position.
+*   **Color Keyframes:** Each keyframe represents a color at a specific point in time. You can tap on a keyframe to change its color.
+*   **Animation Settings:**
+    *   **Interpolation:** Choose between linear and constant interpolation.
+    *   **Time Factor:** Choose how the animation should repeat (loop, ping-pong, shuffle, or once).
+    *   **Duration:** Set the duration of the animation.
+*   **Animation Preview:** See a live preview of your animation.
+*   **Send to Lamp:** Send the animation to your Starklicht lamp.
+*   **Save Animation:** Save your animation to the library for later use.
 
-### 2.3. Animation Library
+### 2.4. Animation Library
 
 The "Animation Library" is where you can find all your saved animations.
 
-*   **Organize Animations:** Group your animations into folders for easy access.
-*   **Edit Animations:** Modify your saved animations at any time.
-*   **Delete Animations:** Remove animations that you no longer need.
+*   **Search:** Search for a specific animation by name.
+*   **Animation List:** This list shows all your saved animations. You can tap on an animation to send it to your lamp.
+*   **Edit Animation:** Long-press on an animation to open the context menu, where you can edit, rename, or delete the animation.
 
-### 2.4. Timeline Orchestration
+### 2.5. Timeline Orchestration
 
 The "Timeline" tab allows you to sequence complex lighting events.
 
-*   **Add Animations to Timeline:** Drag and drop animations from your library onto the timeline.
-*   **Arrange Animations:** Reorder animations on the timeline to create a sequence.
-*   **Set Timings:** Adjust the duration of each animation in the sequence.
+*   **Timeline Editor:** The timeline editor allows you to add, edit, and arrange animation nodes.
+*   **Animation Nodes:** Each node represents an animation from your library. You can tap on a node to change its settings.
 *   **Play Timeline:** Play the entire timeline to see your orchestrated lighting scene.
-
-### 2.5. Group Control
-
-The Starklicht Controller app allows you to control multiple lamps at once.
-
-*   **Create Groups:** Group multiple Starklicht lamps together to control them as one.
-*   **Sync Animations:** Synchronize animations across all lamps in a group.
-*   **Individual Control:** You can still control individual lamps within a group if needed.
+*   **Save Timeline:** Save your timeline for later use.
 
 ## 3. Troubleshooting
 
