@@ -19,6 +19,8 @@ Before you can control your Starklicht lamp, you need to connect it to the app v
 5.  **Tap the "+" button to search for nearby Starklicht lamps.**
 6.  **Tap on your lamp from the list to connect.**
 
+> **_NOTE:_**  Bluetooth Low Energy Protocol requires to access Location. Without Location, you cannot connect to the Starklicht.
+
 Once connected, you will see a confirmation message, and you can start controlling your lamp.
 
 ## 2. App Features
