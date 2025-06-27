@@ -6,7 +6,7 @@ Welcome to the Starklicht Controller app! This guide will walk you through the f
 
 ### 1.1. Installation
 
-The Starklicht Controller app is available on Android, iOS, Windows, macOS, Linux, and the Web. You can download it from the official app stores or from the [Starklicht website](https://starklicht.net/).
+The Starklicht Controller app is buildeable on Android and iOS because it is written in Flutter. It can also be built on Linux and Max and Windows, but the Bluetooth doesn't work there yet.
 
 ### 1.2. Connecting to Your Lamp
 
